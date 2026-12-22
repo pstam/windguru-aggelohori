@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "collector_fetched_at_utc": "2026-12-22T11:30:58.397989Z",
+  "collector_fetched_at_utc": "2026-12-22T12:10:53.898746Z",
   "latest_model_init_utc": "2026-12-22T06:00:00Z",
   "run_signature": "a16f4755b1ce973c",
   "spot": {
@@ -2672,7 +2672,7 @@
       "pro": false,
       "init_utc": "2026-12-22T00:00:00Z",
       "update_last": "2026-12-22 07:38:02",
-      "update_next": "2026-12-22 12:32:00",
+      "update_next": "2026-12-22 19:39:00",
       "rundef_received": "2026122200x0x360x0x360",
       "forecast": [
         {
@@ -7234,18 +7234,18 @@
   },
   "errors": {},
   "source_urls": {
-    "aladin": "https://www.windguru.net/int/iapi.php?q=forecast&id_model=107&id_spot=105316&ai=1&WGCACHEABLE=0&cachefix=1797939056836&rundef=2026122206x0x72x0x72",
-    "zephr": "https://www.windguru.net/int/iapi.php?q=forecast&id_model=64&id_spot=105316&ai=1&WGCACHEABLE=0&cachefix=1797939057133&rundef=2026122200x5x19x5x19x2026122205-2026122200x29x43x29x43-2026122200x53x67x53x67-2026122118x83x97x83x97-2026122112x113x127x113x127",
-    "wrf3": "https://www.windguru.net/int/iapi.php?q=forecast&id_model=98&id_spot=105316&ai=1&WGCACHEABLE=0&cachefix=1797939057459&rundef=2026122200x0x24x0x24-2026122200x25x36x25x36",
-    "ifs_hres": "https://www.windguru.net/int/iapi.php?q=forecast&id_model=117&id_spot=105316&ai=1&WGCACHEABLE=0&cachefix=1797939057774&rundef=2026122200x0x360x0x360",
-    "gfs": "https://www.windguru.net/int/iapi.php?q=forecast&id_model=3&id_spot=105316&ai=1&WGCACHEABLE=0&cachefix=1797939058095&rundef=2026122206x0x240x0x240-2026122200x243x384x249x384"
+    "aladin": "https://www.windguru.net/int/iapi.php?q=forecast&id_model=107&id_spot=105316&ai=1&WGCACHEABLE=0&cachefix=1797941452239&rundef=2026122206x0x72x0x72",
+    "zephr": "https://www.windguru.net/int/iapi.php?q=forecast&id_model=64&id_spot=105316&ai=1&WGCACHEABLE=0&cachefix=1797941452586&rundef=2026122200x5x19x5x19x2026122205-2026122200x29x43x29x43-2026122200x53x67x53x67-2026122118x83x97x83x97-2026122112x113x127x113x127",
+    "wrf3": "https://www.windguru.net/int/iapi.php?q=forecast&id_model=98&id_spot=105316&ai=1&WGCACHEABLE=0&cachefix=1797941452926&rundef=2026122200x0x24x0x24-2026122200x25x36x25x36",
+    "ifs_hres": "https://www.windguru.net/int/iapi.php?q=forecast&id_model=117&id_spot=105316&ai=1&WGCACHEABLE=0&cachefix=1797941453253&rundef=2026122200x0x360x0x360",
+    "gfs": "https://www.windguru.net/int/iapi.php?q=forecast&id_model=3&id_spot=105316&ai=1&WGCACHEABLE=0&cachefix=1797941453629&rundef=2026122206x0x240x0x240-2026122200x243x384x249x384"
   },
   "metadata_urls": {
-    "aladin": "https://www.windguru.net/int/iapi.php?q=wg_model&id_model=107&WGCACHEABLE=0&cachefix=1797939056640",
-    "zephr": "https://www.windguru.net/int/iapi.php?q=wg_model&id_model=64&WGCACHEABLE=0&cachefix=1797939056996",
-    "wrf3": "https://www.windguru.net/int/iapi.php?q=wg_model&id_model=98&WGCACHEABLE=0&cachefix=1797939057319",
-    "ifs_hres": "https://www.windguru.net/int/iapi.php?q=wg_model&id_model=117&WGCACHEABLE=0&cachefix=1797939057629",
-    "gfs": "https://www.windguru.net/int/iapi.php?q=wg_model&id_model=3&WGCACHEABLE=0&cachefix=1797939057958"
+    "aladin": "https://www.windguru.net/int/iapi.php?q=wg_model&id_model=107&WGCACHEABLE=0&cachefix=1797941451999",
+    "zephr": "https://www.windguru.net/int/iapi.php?q=wg_model&id_model=64&WGCACHEABLE=0&cachefix=1797941452430",
+    "wrf3": "https://www.windguru.net/int/iapi.php?q=wg_model&id_model=98&WGCACHEABLE=0&cachefix=1797941452770",
+    "ifs_hres": "https://www.windguru.net/int/iapi.php?q=wg_model&id_model=117&WGCACHEABLE=0&cachefix=1797941453096",
+    "gfs": "https://www.windguru.net/int/iapi.php?q=wg_model&id_model=3&WGCACHEABLE=0&cachefix=1797941453473"
   },
   "requested_rundefs": {
     "aladin": "2026122206x0x72x0x72",
