@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "collector_fetched_at_utc": "2026-12-30T21:19:34.705421Z",
+  "collector_fetched_at_utc": "2026-12-30T22:32:43.751475Z",
   "latest_model_init_utc": "2026-12-30T12:00:00Z",
   "run_signature": "a138a02876509f6f",
   "spot": {
@@ -34,7 +34,7 @@
       "pro": true,
       "init_utc": "2026-12-30T12:00:00Z",
       "update_last": "2026-12-30 15:38:01",
-      "update_next": "2026-12-30 22:20:00",
+      "update_next": "2026-12-31 03:45:00",
       "rundef_received": "2026123012x0x72x0x72",
       "forecast": [
         {
@@ -4508,7 +4508,7 @@
       "pro": false,
       "init_utc": "2026-12-30T12:00:00Z",
       "update_last": "2026-12-30 16:43:02",
-      "update_next": "2026-12-30 22:45:00",
+      "update_next": "2026-12-31 05:20:00",
       "rundef_received": "2026123012x0x240x0x240-2026123012x243x384x243x384",
       "forecast": [
         {
@@ -7052,18 +7052,18 @@
   },
   "errors": {},
   "source_urls": {
-    "aladin": "https://www.windguru.net/int/iapi.php?q=forecast&id_model=107&id_spot=105316&ai=1&WGCACHEABLE=0&cachefix=1798665572483&rundef=2026123012x0x72x0x72",
-    "zephr": "https://www.windguru.net/int/iapi.php?q=forecast&id_model=64&id_spot=105316&ai=1&WGCACHEABLE=0&cachefix=1798665572999&rundef=2026123012x17x31x17x31-2026123012x41x55x41x55-2026123006x71x85x71x85-2026123006x95x109x95x109",
-    "wrf3": "https://www.windguru.net/int/iapi.php?q=forecast&id_model=98&id_spot=105316&ai=1&WGCACHEABLE=0&cachefix=1798665573444&rundef=2026123012x0x24x0x24-2026123012x25x36x25x36",
-    "ifs_hres": "https://www.windguru.net/int/iapi.php?q=forecast&id_model=117&id_spot=105316&ai=1&WGCACHEABLE=0&cachefix=1798665573892&rundef=2026123012x0x360x0x360",
-    "gfs": "https://www.windguru.net/int/iapi.php?q=forecast&id_model=3&id_spot=105316&ai=1&WGCACHEABLE=0&cachefix=1798665574348&rundef=2026123012x0x240x0x240-2026123012x243x384x243x384"
+    "aladin": "https://www.windguru.net/int/iapi.php?q=forecast&id_model=107&id_spot=105316&ai=1&WGCACHEABLE=0&cachefix=1798669961678&rundef=2026123012x0x72x0x72",
+    "zephr": "https://www.windguru.net/int/iapi.php?q=forecast&id_model=64&id_spot=105316&ai=1&WGCACHEABLE=0&cachefix=1798669962054&rundef=2026123012x17x31x17x31-2026123012x41x55x41x55-2026123006x71x85x71x85-2026123006x95x109x95x109",
+    "wrf3": "https://www.windguru.net/int/iapi.php?q=forecast&id_model=98&id_spot=105316&ai=1&WGCACHEABLE=0&cachefix=1798669962461&rundef=2026123012x0x24x0x24-2026123012x25x36x25x36",
+    "ifs_hres": "https://www.windguru.net/int/iapi.php?q=forecast&id_model=117&id_spot=105316&ai=1&WGCACHEABLE=0&cachefix=1798669962830&rundef=2026123012x0x360x0x360",
+    "gfs": "https://www.windguru.net/int/iapi.php?q=forecast&id_model=3&id_spot=105316&ai=1&WGCACHEABLE=0&cachefix=1798669963411&rundef=2026123012x0x240x0x240-2026123012x243x384x243x384"
   },
   "metadata_urls": {
-    "aladin": "https://www.windguru.net/int/iapi.php?q=wg_model&id_model=107&WGCACHEABLE=0&cachefix=1798665572183",
-    "zephr": "https://www.windguru.net/int/iapi.php?q=wg_model&id_model=64&WGCACHEABLE=0&cachefix=1798665572766",
-    "wrf3": "https://www.windguru.net/int/iapi.php?q=wg_model&id_model=98&WGCACHEABLE=0&cachefix=1798665573247",
-    "ifs_hres": "https://www.windguru.net/int/iapi.php?q=wg_model&id_model=117&WGCACHEABLE=0&cachefix=1798665573668",
-    "gfs": "https://www.windguru.net/int/iapi.php?q=wg_model&id_model=3&WGCACHEABLE=0&cachefix=1798665574131"
+    "aladin": "https://www.windguru.net/int/iapi.php?q=wg_model&id_model=107&WGCACHEABLE=0&cachefix=1798669961413",
+    "zephr": "https://www.windguru.net/int/iapi.php?q=wg_model&id_model=64&WGCACHEABLE=0&cachefix=1798669961881",
+    "wrf3": "https://www.windguru.net/int/iapi.php?q=wg_model&id_model=98&WGCACHEABLE=0&cachefix=1798669962280",
+    "ifs_hres": "https://www.windguru.net/int/iapi.php?q=wg_model&id_model=117&WGCACHEABLE=0&cachefix=1798669962665",
+    "gfs": "https://www.windguru.net/int/iapi.php?q=wg_model&id_model=3&WGCACHEABLE=0&cachefix=1798669963247"
   },
   "requested_rundefs": {
     "aladin": "2026123012x0x72x0x72",
